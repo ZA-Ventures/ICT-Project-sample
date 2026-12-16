@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse and filter TechFix repair services and calculate sample prices in PKR.">
+  <title>Services | TechFix</title>
+  <!-- Bootstrap 5 framework, followed by our custom CSS. -->
+  <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/techfix-mark.png" type="image/png">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="TechFix home">
+  <span class="brand-mark" aria-hidden="true"><span class="mark-t"></span><span class="mark-stem"></span><span class="mark-f"></span></span>
+  <span class="brand-name">Tech<span>Fix</span></span>
+</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item"><a class="nav-link active" href="services.html" aria-current="page">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+              <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button>
+          <a class="btn btn-primary" href="contact.html#repair-request">Request a repair <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Home</a> / Repair services</div>
+      <h1>Repair services</h1>
+      <p>Find the right service for your device, compare sample prices and calculate an estimated repair cost.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Explore our services</span><h2>Find the repair you need.</h2></div>
+      <div class="card filter-panel">
+        <div class="row align-items-center">
+          <div class="col-lg-7"><label class="form-label" for="serviceSearch">Search repairs</label><input class="form-control" id="serviceSearch" type="search" placeholder="e.g. screen, battery, software"></div>
+          <div class="col-lg-3"><label class="form-label" for="categoryFilter">Device type</label><select class="form-select" id="categoryFilter"><option value="all">All devices</option><option value="laptop">Laptops</option><option value="mobile">Mobile phones</option><option value="desktop">Desktops</option></select></div>
+          <div class="col-lg-2"><label class="form-label" for="clearFilter">&nbsp;</label><button class="btn btn-outline w-100" id="clearFilter" type="button">Clear filters</button></div>
+        </div>
+      </div>
+      <p class="filter-results" id="resultCount" role="status" aria-live="polite">8 services found</p>
+      <div id="serviceList" class="row"><div class="col-md-6 col-lg-4 service-item" data-devices="laptop mobile">
+  <article class="card service-card">
+    <img src="images/mobile-repair.jpg" alt="Open mobile phone at repair bench" loading="lazy">
+    <div class="card-body">
+      <span class="card-kicker">Laptop · Mobile</span><h3>Screen replacement</h3><p>Replace cracked or damaged display screens.</p>
+      <div class="card-bottom"><span class="price">From PKR 6,500</span><a class="text-link estimate-link" href="#estimator" data-device="mobile" data-service="screen">Get estimate ↗</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-md-6 col-lg-4 service-item" data-devices="laptop mobile">
+  <article class="card service-card">
+    <img src="images/laptop-repair.jpg" alt="Opened laptop on a repair workbench" loading="lazy">
+    <div class="card-body">
+      <span class="card-kicker">Laptop · Mobile</span><h3>Battery replacement</h3><p>Restore power with a replacement battery.</p>
+      <div class="card-bottom"><span class="price">From PKR 3,000</span><a class="text-link estimate-link" href="#estimator" data-device="mobile" data-service="battery">Get estimate ↗</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-md-6 col-lg-4 service-item" data-devices="laptop mobile desktop">
+  <article class="card service-card">
+    <img src="images/hero.jpg" alt="Technician working on a laptop" loading="lazy">
+    <div class="card-body">
+      <span class="card-kicker">All devices</span><h3>Software installation</h3><p>Install operating systems and essential software.</p>
+      <div class="card-bottom"><span class="price">From PKR 1,500</span><a class="text-link estimate-link" href="#estimator" data-device="mobile" data-service="software">Get estimate ↗</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-md-6 col-lg-4 service-item" data-devices="laptop">
+  <article class="card service-card">
+    <img src="images/laptop-repair.jpg" alt="Laptop internals being repaired" loading="lazy">
+    <div class="card-body">
+      <span class="card-kicker">Laptop</span><h3>Keyboard replacement</h3><p>Restore broken or unresponsive laptop keys.</p>
+      <div class="card-bottom"><span class="price">From PKR 4,500</span><a class="text-link estimate-link" href="#estimator" data-device="laptop" data-service="keyboard">Get estimate ↗</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-md-6 col-lg-4 service-item" data-devices="laptop desktop">
+  <article class="card service-card">
+    <img src="images/desktop-repair.jpg" alt="Desktop computer with its case open" loading="lazy">
+    <div class="card-body">
+      <span class="card-kicker">Laptop · Desktop</span><h3>Storage upgrade</h3><p>Upgrade storage capacity with compatible drives.</p>
+      <div class="card-bottom"><span class="price">From PKR 6,500</span><a class="text-link estimate-link" href="#estimator" data-device="laptop" data-service="storage">Get estimate ↗</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-md-6 col-lg-4 service-item" data-devices="laptop mobile desktop">
+  <article class="card service-card">
+    <img src="images/team.jpg" alt="Technicians reviewing a computer" loading="lazy">
+    <div class="card-body">
+      <span class="card-kicker">All devices</span><h3>Hardware diagnostics</h3><p>Identify device issues and possible repair options.</p>
+      <div class="card-bottom"><span class="price">From PKR 1,000</span><a class="text-link estimate-link" href="#estimator" data-device="mobile" data-service="diagnostic">Get estimate ↗</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-md-6 col-lg-4 service-item" data-devices="mobile">
+  <article class="card service-card">
+    <img src="images/mobile-repair.jpg" alt="Careful phone component repair" loading="lazy">
+    <div class="card-body">
+      <span class="card-kicker">Mobile</span><h3>Charging port repair</h3><p>Inspect and resolve damaged charging connectors.</p>
+      <div class="card-bottom"><span class="price">From PKR 2,500</span><a class="text-link estimate-link" href="#estimator" data-device="mobile" data-service="charging">Get estimate ↗</a></div>
+    </div>
+  </article>
+</div>
+<div class="col-md-6 col-lg-4 service-item" data-devices="desktop">
+  <article class="card service-card">
+    <img src="images/desktop-repair.jpg" alt="Technician servicing a desktop tower" loading="lazy">
+    <div class="card-body">
+      <span class="card-kicker">Desktop</span><h3>Desktop cleaning</h3><p>Remove dust and maintain internal components.</p>
+      <div class="card-bottom"><span class="price">From PKR 1,800</span><a class="text-link estimate-link" href="#estimator" data-device="desktop" data-service="cleaning">Get estimate ↗</a></div>
+    </div>
+  </article>
+</div></div>
+      <div id="noResults" class="empty-state" hidden><h3>No matching services</h3><p class="muted">Try a different search or device category.</p></div>
+    </div>
+  </section>
+  <section class="section section-white" id="estimator">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Repair calculator</span><h2>Know your estimated cost.</h2><p>Select a device and an available repair to see a sample price right away.</p></div>
+      <div class="estimator">
+        <div class="row">
+          <div class="col-lg-7">
+            <form id="estimatorForm">
+              <div class="form-group"><label class="form-label" for="estimateDevice">1. Device type</label><select class="form-select" id="estimateDevice"><option value="">Choose a device</option><option value="laptop">Laptop</option><option value="mobile">Mobile phone</option><option value="desktop">Desktop computer</option></select></div>
+              <div class="form-group"><label class="form-label" for="estimateService">2. Repair service</label><select class="form-select" id="estimateService"><option value="">Choose a service</option></select></div>
+              <button class="btn btn-primary" type="submit">Calculate estimate</button>
+              <p class="form-help">Sample prices only. Final cost depends on device model, inspection and parts.</p>
+            </form>
+          </div>
+          <div class="col-lg-5"><div class="estimate-result" aria-live="polite"><h3>Your estimate</h3><div class="estimate-price" id="estimatedPrice">PKR —</div><small id="estimateSummary">Select your device and service</small><a id="proceedRequest" class="btn btn-white disabled" aria-disabled="true" role="link">Continue to request ↗</a></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Sample price guide</span><h2>Transparent pricing.</h2><p>All amounts in Pakistani rupees (PKR). A dash indicates an unavailable service.</p></div>
+      <div class="card table-responsive"><table class="table"><thead><tr><th scope="col">Repair service</th><th scope="col">Laptop</th><th scope="col">Mobile phone</th><th scope="col">Desktop</th></tr></thead><tbody><tr><th scope="row">Screen replacement</th><td>12,000</td><td>6,500</td><td>—</td></tr>
+<tr><th scope="row">Battery replacement</th><td>5,500</td><td>3,000</td><td>—</td></tr>
+<tr><th scope="row">Software installation</th><td>2,000</td><td>1,500</td><td>2,500</td></tr>
+<tr><th scope="row">Keyboard replacement</th><td>4,500</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">Storage upgrade</th><td>6,500</td><td>—</td><td>7,000</td></tr>
+<tr><th scope="row">Hardware diagnostics</th><td>1,500</td><td>1,000</td><td>1,800</td></tr>
+<tr><th scope="row">Charging port repair</th><td>—</td><td>2,500</td><td>—</td></tr>
+<tr><th scope="row">Desktop cleaning</th><td>—</td><td>—</td><td>1,800</td></tr></tbody></table></div>
+      <p class="form-help">For this demonstration only, the amounts above are also used by the calculator.</p>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 col-md-6">
+        <a class="brand" href="index.html" aria-label="TechFix home">
+  <span class="brand-mark" aria-hidden="true"><span class="mark-t"></span><span class="mark-stem"></span><span class="mark-f"></span></span>
+  <span class="brand-name">Tech<span>Fix</span></span>
+</a>
+        <p>Your trusted technology repair partner. Clear estimates, careful repairs and practical support.</p>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3>Explore</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="services.html">Repair services</a></li><li><a href="faq.html">Frequently asked questions</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h3>Contact</h3>
+        <ul><li>Islamabad, Pakistan (demo location)</li><li>0300 000 0000 (sample number)</li><li><a href="contact.html">Send a demo enquiry</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h3>Opening hours</h3>
+        <p>Mon–Sat<br>10:00 AM – 7:00 PM<br>Sunday: Closed</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 TechFix. Class project.</span><span>Fictional business · Frontend demonstration only</span></div>
+  </div>
+</footer>
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
